@@ -6,4 +6,5 @@
 <resources>
     <string name="def_backup_transport" translatable="false">com.stevesoltys.seedvault.transport.ConfigurableBackupTransport</string>
     <integer name="def_statusBarVibrateIconEnabled">1</integer>
+    <bool name="def_double_tap_to_sleep">true</bool>
 </resources>
