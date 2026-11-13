@@ -5,4 +5,5 @@
 -->
 <resources>
     <string name="def_backup_transport" translatable="false">com.stevesoltys.seedvault.transport.ConfigurableBackupTransport</string>
+    <integer name="def_statusBarVibrateIconEnabled">1</integer>
 </resources>
