@@ -6,5 +6,6 @@
 <carrier_config_list>
     <carrier_config>
         <boolean name="hide_lte_plus_data_icon_bool" value="false" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
     </carrier_config>
 </carrier_config_list>
