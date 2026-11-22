@@ -11,4 +11,7 @@
     <overlay package="custom.overlay.themepicker.com.android.settings" mutable="false" enabled="true" />
     <overlay package="custom.overlay.themepicker.com.android.launcher3" mutable="false" enabled="true" />
     <overlay package="custom.overlay.defaults.android" mutable="false" enabled="true" />
+    <overlay package="custom.overlay.defaults.providers.settings" mutable="false" enabled="true" />
+    <overlay package="custom.overlay.defaults.settings" mutable="false" enabled="true" />
+    <overlay package="custom.overlay.defaults.systemui" mutable="false" enabled="true" />
 </config>
