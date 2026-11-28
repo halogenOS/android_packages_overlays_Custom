@@ -27,4 +27,22 @@
     <string-array name="theming_defaults" translatable="false">
         <item>*|VIBRANT|#00B4E7</item>
     </string-array>
+
+    <!-- Default font of display text. -->
+    <string name="config_defaultFontPackageDisplay" translatable="false">custom.font.figtree</string>
+
+    <!-- Default font of headlines. -->
+    <string name="config_defaultFontPackageHeadlines" translatable="false">custom.font.figtree</string>
+
+    <!-- Default font of titles. -->
+    <string name="config_defaultFontPackageTitles" translatable="false">custom.font.figtree</string>
+
+    <!-- Default font of labels and buttons. -->
+    <string name="config_defaultFontPackageLabels" translatable="false">custom.font.adwaitasans</string>
+
+    <!-- Default font of body and other text. -->
+    <string name="config_defaultFontPackageBody" translatable="false">custom.font.adwaitasans</string>
+
+    <!-- Default font of the clock. -->
+    <string name="config_defaultFontPackageClock" translatable="false">custom.font.figtree</string>
 </resources>
