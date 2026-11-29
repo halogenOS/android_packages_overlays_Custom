@@ -8,6 +8,7 @@
     <overlay package="custom.overlay.tablet.com.android.systemui" mutable="false" enabled="true" />
     <overlay package="custom.overlay.clockstyles.com.android.systemui" mutable="false" enabled="true" />
     <overlay package="custom.overlay.clockstyles.com.android.wallpaper" mutable="false" enabled="true" />
+    <overlay package="custom.overlay.clockstyles.custom.standbyvariants.clock" mutable="false" enabled="true" />
     <overlay package="custom.overlay.themepicker.com.android.settings" mutable="false" enabled="true" />
     <overlay package="custom.overlay.themepicker.com.android.launcher3" mutable="false" enabled="true" />
     <overlay package="custom.overlay.defaults.android" mutable="false" enabled="true" />
