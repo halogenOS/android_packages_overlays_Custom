@@ -45,4 +45,9 @@
 
     <!-- Default font of the clock. -->
     <string name="config_defaultFontPackageClock" translatable="false">custom.font.figtree</string>
+
+    <!-- Higher fling velocity ceiling (stock 8000dp) and lower scroll friction (stock 0.015)
+         for snappier scrolling and faster flings across screen densities. -->
+    <dimen name="config_viewMaxFlingVelocity">12000dp</dimen>
+    <item name="config_scrollFriction" format="float" type="dimen">0.009</item>
 </resources>
